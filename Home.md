@@ -8,3 +8,4 @@
 #### Installing Datawrapper
 
 * [Installation Guide](wiki/Installing Datawrapper)
+* [Detailed Installation Guide](wiki/Detailed installation instructions)
